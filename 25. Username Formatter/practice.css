@@ -1,0 +1,12 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2em;
+    background-color: black;
+    color: white;
+}
+
+#tryLuck {
+    background-color: red;
+    font-size: 2em;
+    margin: 50px 20px;
+}
